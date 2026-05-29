@@ -6,7 +6,7 @@ import { DoctorContext } from '../context/DoctorContext'
 import { useNavigate } from 'react-router-dom'
 
 const Navbar = () => {
-
+//HIIis
     const { aToken, setAToken } = useContext(AdminContext)
     const { setDToken } = useContext(DoctorContext)
 
